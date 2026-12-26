@@ -60,7 +60,7 @@ Currently exploring **C++, Linux, System Programming, and DSA**.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KusumChoudhary10&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=KusumChoudhary10&show_icons=true&theme=tokyonight&hide_border=true)
 
 ## 🔥 Contribution Streak
 
