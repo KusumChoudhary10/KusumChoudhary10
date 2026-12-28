@@ -1,6 +1,6 @@
 # Hi, I'm Kusum Choudhary 👋
 
-### E&TC Student | C++ Developer | Exploring Systems Programming
+### Engg. student passionate about C++, problem-solving, and building things.
 
 I'm an Electronics and Telecommunication Engineering student interested in software development, systems programming, and problem-solving.
 
