@@ -57,9 +57,10 @@ Currently exploring **C++, Linux, System Programming, and DSA**.
 | [Python Voice Assistant](https://github.com/KusumChoudhary10/python-voice-assistant) | A voice-controlled desktop assistant. | Python |
 
 ---
+
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KusumChoudhary10&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=KusumChoudhary10&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 📊 GitHub Statistics
 
